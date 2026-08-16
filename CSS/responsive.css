@@ -1,0 +1,332 @@
+/* ------------ tablet --------*/
+@media screen and (max-width:991px){
+.container{
+    width:90%;
+}
+.navbar{
+    width:90%;
+}
+.navbar ul{
+    padding:10px 0;
+}
+.navbar ul li{
+    padding-right:18px;
+}
+.home-content h1{
+    font-size:55px;
+}
+#about .about-img{
+    width:40%;
+}
+#about .about-text{
+    width:55%;
+    margin-left:5%;
+}
+.about-text h2{
+    font-size:30px;
+}
+.about-text p{
+    font-size:14px;
+}
+.about-text ul li{
+    width:100%;
+}
+.services-div{
+    flex-wrap:wrap;
+}
+.services-div .single-services{
+    width:50%;
+}
+.por-img .item{
+    width:50%;
+}
+#portfolio ul{
+    width:70%;
+}
+.bar{
+    height:auto;
+    padding:50px 0;
+}
+.all-item{
+    flex-wrap:wrap;
+}
+.all-item .item{
+    width:50%;
+    margin:20px 0;
+}
+.test{
+    width:80%;
+}
+.test-img{
+    width:18%;
+}
+.test-content{
+    width:65%;
+}
+.container .all-blog{
+    flex-wrap:wrap;
+}
+.blog-item{
+    width:45%;
+}
+.blog-item:last-child{
+    width:45%;
+}
+.black-div ul{
+    width:40%;
+}
+.black-div p{
+    width:80%;
+}
+}
+
+/* ------------ mobile --------*/
+@media screen and (max-width:767px){
+.container{
+    width:90%;
+}
+#home{
+    min-height:100vh;
+}
+.navbar{
+    width:90%;
+    padding:15px 0;
+}
+.logo{
+    margin-top:10px;
+}
+.logo h2{
+    font-size:22px;
+}
+.navbar .icon{
+    display:block;
+    float:right;
+    color:white;
+    font-size:25px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.navbar ul{
+    display:none;
+}
+.home-content h3{
+    font-size:21px;
+}
+.home-content h1{
+    font-size:42px;
+}
+.home-content h4{
+    font-size:20px;
+}
+#about{
+    margin:50px 0 20px;
+    padding:30px 0;
+}
+#about .about-img{
+    width:85%;
+    float:none;
+    margin:0 auto 50px;
+}
+#about .about-text{
+    width:100%;
+    float:none;
+    margin:0;
+}
+.about-text h2{
+    font-size:28px;
+}
+.about-text p{
+    font-size:14px;
+}
+.about-text ul li{
+    width:100%;
+    padding-bottom:15px;
+}
+.about-text button{
+    padding:12px 15px;
+    font-size:14px;
+}
+.about-text .btn1{
+    margin-left:8px;
+}
+#services{
+    margin:40px 0 20px;
+    padding:40px 0;
+}
+#services h2,
+#portfolio h2,
+#testimonial h2,
+#blog h2,
+#contact h2{
+    font-size:30px;
+}
+.services-div{
+    display:block;
+}
+.services-div .single-services{
+    width:100%;
+    padding:30px 15px;
+}
+#portfolio{
+    padding:30px 0;
+}
+#portfolio .container{
+    padding:20px 0;
+}
+#portfolio ul{
+    width:100%;
+    flex-wrap:wrap;
+    gap:15px;
+}
+.por-img .item{
+    width:100%;
+    padding:10px 0;
+}
+.bar{
+    padding:40px 0;
+}
+.all-item{
+    display:flex;
+    flex-direction:column;
+}
+.all-item .item{
+    width:100%;
+    margin:20px 0;
+}
+#testimonial{
+    margin:30px 0;
+    padding:20px 0;
+}
+.test{
+    width:95%;
+    padding:50px 25px 30px;
+    display:block;
+    text-align:center;
+}
+#testimonial .border{
+    border-width:60px;
+}
+.test-img{
+    width:100px;
+    margin:0 auto 20px;
+}
+.test-content{
+    width:100%;
+}
+.test-content p{
+    font-size:14px;
+}
+#blog{
+    padding:30px 0;
+}
+.container .all-blog{
+    display:block;
+}
+.blog-item,
+.blog-item:last-child{
+    width:100%;
+    margin:20px 0;
+}
+#contact{
+    padding:30px 0;
+    margin:20px auto;
+}
+.contact-form{
+    width:100%;
+}
+.form-row{
+    display:block;
+}
+.form-row input{
+    margin-bottom:15px;
+}
+.contact-form button{
+    width:100%;
+}
+.black-div{
+    padding:40px 0;
+}
+.black-div ul{
+    width:70%;
+}
+.black-div p{
+    width:90%;
+    font-size:13px;
+}
+}
+
+/* ------------ small mobile --------*/
+@media screen and (max-width:480px){
+.container{
+    width:92%;
+}
+.home-content h3{
+    font-size:18px;
+}
+.home-content h1{
+    font-size:35px;
+}
+.home-content h4{
+    font-size:17px;
+}
+.about-img .border{
+    border-width:5px;
+}
+.about-img .border .img{
+    top:15px;
+    left:15px;
+}
+.about-text h2{
+    font-size:25px;
+}
+.about-text p{
+    font-size:13px;
+}
+.about-text button{
+    padding:11px 12px;
+    font-size:13px;
+}
+.about-text .btn1{
+    margin-left:5px;
+}
+#services h2,
+#portfolio h2,
+#testimonial h2,
+#blog h2,
+#contact h2{
+    font-size:27px;
+}
+.line{
+    width:150px;
+}
+#portfolio ul{
+    font-size:13px;
+}
+.test{
+    padding:45px 15px 20px;
+}
+#testimonial .border{
+    border-width:50px;
+}
+.test-img{
+    width:85px;
+}
+.test-content h3{
+    font-size:18px;
+}
+.test-content p{
+    font-size:13px;
+}
+.blog-item h3{
+    font-size:18px;
+}
+.blog-item p{
+    font-size:13px;
+}
+.black-div ul{
+    width:90%;
+}
+.black-div p{
+    font-size:12px;
+}
+}
